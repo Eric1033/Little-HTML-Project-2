@@ -45,6 +45,12 @@
             <label for="service">What service do you want:</label>
             <textarea id="service" placeholder="service" name="ServiceRequest" required></textarea>
             <br>
+            <label for="Person">Are you the person this service is for, or are you requesting on behalf of someone:</label>
+            <select name="Person" id="Person">
+                <option value="FirstPerson">I am the person the service is for</option>
+                <option value="ThirdPerson">This is on behalf of someone else</option>
+            </select> 
+            <br>
             <span>Is your need for the service urgent:</span>
             <label for="YesIsUrgent">Yes: </label>
             <input id="YesIsUrgent" type="radio" name="IsUrgent" value="yes" required>
