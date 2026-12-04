@@ -43,7 +43,13 @@
     <form>
         <div>
             <label for="service">What service do you want:</label>
-            <textarea id="service" placeholder="service"></textarea>
+            <textarea id="service" placeholder="service" name="ServiceRequest" required></textarea>
+            <br>
+            <span>Is your need for the service urgent:</span>
+            <label for="YesIsUrgent">Yes: </label>
+            <input id="YesIsUrgent" type="radio" name="IsUrgent" value="yes" required>
+            <label for="NoIsNotUrgent">No:</label>
+            <input id="NoIsNotUrgent" type="radio" name="IsUrgent" value="no" required>
             <br>
             <br>
             <button type="submit">submit</button>
