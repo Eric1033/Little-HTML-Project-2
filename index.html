@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/x-icon" href="images/powershell-terminal.jpg">
   </head>
+  
   <body>
     <h1>Services</h1>
     <hr>
@@ -51,11 +52,13 @@
                 <option value="ThirdPerson">This is on behalf of someone else</option>
             </select> 
             <br>
-            <span>Is your need for the service urgent:</span>
-            <label for="YesIsUrgent">Yes: </label>
-            <input id="YesIsUrgent" type="radio" name="IsUrgent" value="yes" required>
-            <label for="NoIsNotUrgent">No:</label>
-            <input id="NoIsNotUrgent" type="radio" name="IsUrgent" value="no" required>
+            <div style="background-color: rgba(25, 104, 146, 0.487)">
+                <span>Is your need for the service urgent:</span>
+                <label for="YesIsUrgent">Yes: </label>
+                <input id="YesIsUrgent" type="radio" name="IsUrgent" value="yes" required>
+                <label for="NoIsNotUrgent">No:</label>
+                <input id="NoIsNotUrgent" type="radio" name="IsUrgent" value="no" required>
+            </div>
             <br>
             <label for="contact">Enter any contact information you have here</label>
             <input id="contact" required name="ContactInfo">
